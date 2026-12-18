@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+logs/
+*.log
+build/
+*.spec.bak
+.venv/
+venv/
+.idea/
+.vscode/
+*.dxf
+*.jpg
+*.png
+!dist/R2V-win64-portable.zip

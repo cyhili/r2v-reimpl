@@ -1,0 +1,16 @@
+# R2V 光栅转矢量工具 依赖清单
+# 运行环境：Python 3.14（代码内含针对 3.14 的 monkey-patch）
+# 建议使用独立虚拟环境安装：pip install -r requirements.txt
+
+numpy>=1.26
+opencv-python>=4.9
+
+# 中心线模式(thinning_fast)优先使用 cv2.ximgproc.thinning 加速；
+# 若未安装 opencv-contrib-python，代码会自动回退到纯 Python 的
+# Zhang-Suen 骨架算法（功能等价，但速度更慢）。
+opencv-contrib-python>=4.9
+
+Pillow>=10.0
+
+# 拖拽导入图像功能依赖；缺失时 GUI 会自动降级为"文件选择"对话框。
+tkinterdnd2>=0.3.0
